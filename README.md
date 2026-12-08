@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.jpg" alt="NocTris" width="720">
+  <img src="assets/banner.jpg" alt="NocTris" width="720">
 </p>
 
 <h1 align="center">NocTris</h1>
@@ -12,7 +12,7 @@
 NocTris is a Tetris trainer made to help beginners and improving players practice handling, stacking and attacking. It runs in your browser from one `.html` file. No install, no account, works offline once you have the file.
 
 <p align="center">
-  <img src="images/nukie.png" alt="Nukie" width="140"><br>
+  <img src="assets/nukie.png" alt="Nukie" width="140"><br>
   <i>Nukie, the bot you train against.</i>
 </p>
 
@@ -27,7 +27,7 @@ NocTris is a Tetris trainer made to help beginners and improving players practic
 - **Save the game:** the **Download!!** button in Settings saves the whole game as one HTML file.
 
 <p align="center">
-  <img src="images/assess-art.png" alt="Assess art" width="520">
+  <img src="assets/assess-art.png" alt="Assess art" width="520">
 </p>
 
 ## How to run
@@ -76,7 +76,7 @@ The full list is in the game under **Settings → What's new → Past updates**.
 | Testers | Morick_, VinceHD, Tiki2TGT, 32bits, Rishkee |
 
 <p align="center">
-  <img src="images/background.jpg" alt="Official NocTris background by Morick_" width="520"><br>
+  <img src="assets/background.jpg" alt="Official NocTris background by Morick_" width="520"><br>
   <i>Official NocTris background, art by Morick_.</i>
 </p>
 
