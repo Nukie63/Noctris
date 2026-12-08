@@ -18,7 +18,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Latest: N63.1.11.** New **Assess** training, a new **Settings** menu, the official **NocTris background by Morick_**, and more music.
+> **Latest: N63.1.11.** New **Assess** training, a new **Settings** menu, the official **NocTris background by Morick_**, and more music by 32Bits.
 
 <div align="center">
 <img src="assets/banner.jpg" alt="NocTris official background by Morick_" width="100%">
